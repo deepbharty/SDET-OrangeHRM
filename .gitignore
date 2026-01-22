@@ -1,0 +1,22 @@
+# Maven
+target/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Allure
+allure-results/
+allure-report/
+
+# Reports (optional)
+test-output/
+reports/
+
+# Credentials (if any)
+*.env

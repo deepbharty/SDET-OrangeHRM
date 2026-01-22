@@ -1,0 +1,17 @@
+<suite name="Parallel Suite" parallel="suite" thread-count="3">
+
+    <test name="ChromeTests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="test.OrangeHRMLoginTest"/>
+        </classes>
+    </test>
+
+    <test name="FirefoxTest">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="test.OrangeHRMLoginTest"/>
+        </classes>
+    </test>
+
+</suite>
