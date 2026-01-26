@@ -10,22 +10,28 @@ import java.nio.file.Files;
 
 public class ScreenshotUtil {
 
-    public static void takeScreenshot(String testName, String status) {
+    public static String takeScreenshot(String testName, String status) {
         try {
             WebDriver driver = DriverFactory.getDriver();
 
             File src = ((TakesScreenshot) driver)
                     .getScreenshotAs(OutputType.FILE);
 
+            // Screenshot folder inside Extent report
+            String screenshotDir = "target/ExtentReport/screenshots/";
+
             File dest = new File(
-                    "target/screenshots/" + testName + "_" + status + ".png"
+                    screenshotDir + testName + "_" + status + ".png"
             );
 
             dest.getParentFile().mkdirs();
             Files.copy(src.toPath(), dest.toPath());
 
+            return dest.getPath();   // important for Extent attachment
+
         } catch (Exception e) {
             e.printStackTrace();
+            return null;
         }
     }
 }
