@@ -7,6 +7,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
+import java.util.List;
 
 /**
  * WaitUtils provides reusable explicit waits used across all pages.
@@ -50,6 +51,14 @@ public final class WaitUtils {
 
         new WebDriverWait(driver, Duration.ofSeconds(FrameworkConstants.OTP_TIMEOUT))
                 .until(ExpectedConditions.invisibilityOfElementLocated(locator));
+    }
+
+    /**
+     * Wait until ALL elements are visible (Used for dynamic dropdowns)
+     */
+    public static List<WebElement> waitForAllVisible(WebDriver driver, By locator) {
+        return new WebDriverWait(driver, Duration.ofSeconds(FrameworkConstants.EXPLICIT_WAIT))
+                .until(ExpectedConditions.visibilityOfAllElementsLocatedBy(locator));
     }
 
 

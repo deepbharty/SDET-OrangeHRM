@@ -10,7 +10,7 @@
 
     <test name="LoginTests">
         <classes>
-            <class name="test.UserDashboardTest"/>
+            <class name="test.AddUserTest"/>
         </classes>
     </test>
 

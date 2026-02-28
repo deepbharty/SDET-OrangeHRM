@@ -1,0 +1,10 @@
+{
+  "addAdminUser": {
+    "userRole": "Admin",
+    "employeeName": "test001  automation",
+    "status": "Enabled",
+    "username": "autoUser",
+    "password": "Admin@123",
+    "confirmPassword": "Admin@123"
+  }
+}

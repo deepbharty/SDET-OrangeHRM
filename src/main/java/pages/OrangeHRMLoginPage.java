@@ -3,6 +3,7 @@ package pages;
 import base.BasePage;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import utilities.ScrollUtils;
 
 public class OrangeHRMLoginPage extends BasePage {
 
@@ -11,6 +12,7 @@ public class OrangeHRMLoginPage extends BasePage {
     private  final By loginButton=By.xpath("//button[@type='submit']");
 
     public OrangeHRMLoginPage(WebDriver driver) {
+
         super(driver);
     }
 
@@ -28,6 +30,7 @@ public class OrangeHRMLoginPage extends BasePage {
 
     public void loginButtonClick(){
 
+       // ScrollUtils.scrollToElementCenter(By loginButton);
         click(loginButton);
     }
 

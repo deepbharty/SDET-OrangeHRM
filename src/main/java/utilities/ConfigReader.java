@@ -14,6 +14,7 @@ public final class ConfigReader {
 
 
     private static void loadProperties() {
+
         if (properties == null) {
             properties = new Properties();
             try {
